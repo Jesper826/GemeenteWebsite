@@ -1,123 +1,247 @@
 <!doctype html>
 <html lang="nl">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Informatie en diensten van de gemeente Amsterdam. Regel uw zaken, lees het nieuws en ontdek projecten in de stad.">
+    <meta name="description"
+        content="Informatie en diensten van de gemeente Amsterdam. Regel uw zaken, lees het nieuws en ontdek projecten in de stad.">
     <title data-nl="Gemeente Amsterdam" data-en="City of Amsterdam">Gemeente Amsterdam</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="assets/js/main.js" defer></script>
 </head>
+
 <body>
-<a class="skip-link" href="#main" data-nl="Ga naar hoofdinhoud" data-en="Skip to main content">Ga naar hoofdinhoud</a>
-<header class="site-header">
-    <div class="container header-content">
-        <a class="brand page-link" href="index.html" aria-label="Gemeente Amsterdam - home">
-            <span class="brand-mark" aria-hidden="true">✕<br>✕<br>✕</span>
-            <span class="brand-name">Gemeente<br>Amsterdam</span>
-        </a>
-        <nav class="main-navigation" aria-label="Hoofdnavigatie">
-            <a class="page-link current" href="index.html" aria-current="page" data-nl="Home" data-en="Home">Home</a>
-            <a class="page-link" href="pages/diensten.html" data-nl="Inwoners" data-en="Residents">Inwoners</a>
-            <a class="page-link" href="pages/diensten.html" data-nl="Ondernemers" data-en="Businesses">Ondernemers</a>
-            <a class="page-link" href="pages/nieuws.html" data-nl="Bezoekers" data-en="Visitors">Bezoekers</a>
-            <a class="page-link" href="pages/projecten.html" data-nl="Bestuur" data-en="City administration">Bestuur</a>
-            <a class="page-link" href="pages/contact.html" data-nl="Contact" data-en="Contact">Contact</a>
-        </nav>
-        <div class="header-tools">
-            <button class="language-switch" id="language-switch" type="button">EN</button>
-            <a class="button button-dark page-link" href="pages/melding.html" data-nl="Melding doen" data-en="Report an issue">Melding doen</a>
-        </div>
-    </div>
-</header>
-<main id="main">
-    <section class="home-hero">
-        <div class="container hero-content">
-            <p class="eyebrow" data-nl="Gemeente Amsterdam" data-en="City of Amsterdam">Gemeente Amsterdam</p>
-            <h1 data-nl="Welkom op amsterdam.nl" data-en="Welcome to amsterdam.nl">Welkom op amsterdam.nl</h1>
-            <p class="hero-lead" data-nl="Informatie en diensten van de gemeente Amsterdam" data-en="Information and services from the City of Amsterdam">Informatie en diensten van de gemeente Amsterdam</p>
-            <form class="hero-search" action="pages/zoeken.html" method="get">
-                <input type="hidden" name="lang" value="nl">
-                <label class="visually-hidden" for="site-search" data-nl="Waar bent u naar op zoek?" data-en="What are you looking for?">Waar bent u naar op zoek?</label>
-                <input id="site-search" name="q" type="search" placeholder="Waar bent u naar op zoek?" data-placeholder-nl="Waar bent u naar op zoek?" data-placeholder-en="What are you looking for?" required>
-                <button class="button button-dark" type="submit" data-nl="Zoeken" data-en="Search">Zoeken</button>
-            </form>
-            <div class="popular-searches">
-                <strong data-nl="Veel gezocht:" data-en="Popular:">Veel gezocht:</strong>
-                <a class="hero-tag page-link" href="pages/diensten.html?q=afval" data-nl="afval" data-en="waste">afval</a>
-                <a class="hero-tag page-link" href="pages/diensten.html?q=parkeren" data-nl="parkeren" data-en="parking">parkeren</a>
-                <a class="hero-tag page-link" href="pages/dienst-paspoort.html" data-nl="paspoort" data-en="passport">paspoort</a>
-                <a class="hero-tag page-link" href="pages/dienst-verhuizing.html" data-nl="verhuizing" data-en="moving">verhuizing</a>
+    <a class="skip-link" href="#main" data-nl="Ga naar hoofdinhoud" data-en="Skip to main content">Ga naar
+        hoofdinhoud</a>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand page-link" href="index.html" aria-label="Gemeente Amsterdam - home">
+                <span class="brand-mark" aria-hidden="true">✕<br>✕<br>✕</span>
+                <span class="brand-name">Gemeente<br>Amsterdam</span>
+            </a>
+            <nav class="main-navigation" aria-label="Hoofdnavigatie">
+                <a class="page-link current" href="index.html" aria-current="page" data-nl="Home"
+                    data-en="Home">Home</a>
+                <a class="page-link" href="pages/diensten.html" data-nl="Inwoners" data-en="Residents">Inwoners</a>
+                <a class="page-link" href="pages/diensten.html" data-nl="Ondernemers"
+                    data-en="Businesses">Ondernemers</a>
+                <a class="page-link" href="pages/nieuws.html" data-nl="Bezoekers" data-en="Visitors">Bezoekers</a>
+                <a class="page-link" href="pages/projecten.html" data-nl="Bestuur"
+                    data-en="City administration">Bestuur</a>
+                <a class="page-link" href="pages/contact.html" data-nl="Contact" data-en="Contact">Contact</a>
+            </nav>
+            <div class="header-tools">
+                <button class="language-switch" id="language-switch" type="button">EN</button>
+                <a class="button button-dark page-link" href="pages/melding.html" data-nl="Melding doen"
+                    data-en="Report an issue">Melding doen</a>
             </div>
         </div>
-    </section>
-
-    <div class="container home-content">
-        <section class="home-section quick-section" aria-labelledby="quick-title">
-            <div class="quick-intro">
-                <p class="eyebrow" data-nl="Direct regelen" data-en="Get things done">Direct regelen</p>
-                <h2 id="quick-title" data-nl="Snel naar" data-en="Quick links">Snel naar</h2>
-                <p data-nl="Veelgebruikte diensten en informatie." data-en="Popular services and information.">Veelgebruikte diensten en informatie.</p>
-                <a class="text-link page-link" href="pages/diensten.html" data-nl="Alle onderwerpen bekijken" data-en="View all topics">Alle onderwerpen bekijken</a>
+    </header>
+    <main id="main">
+        <section class="home-hero">
+            <div class="container hero-content">
+                <p class="eyebrow" data-nl="Gemeente Amsterdam" data-en="City of Amsterdam">Gemeente Amsterdam</p>
+                <h1 data-nl="Welkom op amsterdam.nl" data-en="Welcome to amsterdam.nl">Welkom op amsterdam.nl</h1>
+                <p class="hero-lead" data-nl="Informatie en diensten van de gemeente Amsterdam"
+                    data-en="Information and services from the City of Amsterdam">Informatie en diensten van de gemeente
+                    Amsterdam</p>
+                <form class="hero-search" action="pages/zoeken.html" method="get">
+                    <input type="hidden" name="lang" value="nl">
+                    <label class="visually-hidden" for="site-search" data-nl="Waar bent u naar op zoek?"
+                        data-en="What are you looking for?">Waar bent u naar op zoek?</label>
+                    <input id="site-search" name="q" type="search" placeholder="Waar bent u naar op zoek?"
+                        data-placeholder-nl="Waar bent u naar op zoek?" data-placeholder-en="What are you looking for?"
+                        required>
+                    <button class="button button-dark" type="submit" data-nl="Zoeken" data-en="Search">Zoeken</button>
+                </form>
+                <div class="popular-searches">
+                    <strong data-nl="Veel gezocht:" data-en="Popular:">Veel gezocht:</strong>
+                    <a class="hero-tag page-link" href="pages/diensten.html?q=afval" data-nl="afval"
+                        data-en="waste">afval</a>
+                    <a class="hero-tag page-link" href="pages/diensten.html?q=parkeren" data-nl="parkeren"
+                        data-en="parking">parkeren</a>
+                    <a class="hero-tag page-link" href="pages/dienst-paspoort.html" data-nl="paspoort"
+                        data-en="passport">paspoort</a>
+                    <a class="hero-tag page-link" href="pages/dienst-verhuizing.html" data-nl="verhuizing"
+                        data-en="moving">verhuizing</a>
+                </div>
             </div>
-            <ul class="quick-links">
-                <li><a class="quick-link page-link" href="pages/afspraak.html"><span data-nl="Afspraak maken" data-en="Make an appointment">Afspraak maken</span><span aria-hidden="true">→</span></a></li>
-                <li><a class="quick-link page-link" href="pages/melding.html"><span data-nl="Melding openbare ruimte" data-en="Public-space report">Melding openbare ruimte</span><span aria-hidden="true">→</span></a></li>
-                <li><a class="quick-link page-link" href="pages/dienst-verhuizing.html"><span data-nl="Verhuizen" data-en="Moving home">Verhuizen</span><span aria-hidden="true">→</span></a></li>
-                <li><a class="quick-link page-link" href="pages/diensten.html"><span data-nl="Parkeren" data-en="Parking">Parkeren</span><span aria-hidden="true">→</span></a></li>
-                <li><a class="quick-link page-link" href="pages/dienst-paspoort.html"><span data-nl="Paspoort en identiteitskaart" data-en="Passport and identity card">Paspoort en identiteitskaart</span><span aria-hidden="true">→</span></a></li>
-                <li><a class="quick-link page-link" href="pages/diensten.html"><span data-nl="Belastingen" data-en="Taxes">Belastingen</span><span aria-hidden="true">→</span></a></li>
-            </ul>
         </section>
 
-        <section class="home-section" aria-labelledby="services-title">
-            <div class="section-heading">
-                <div><p class="eyebrow" data-nl="Regel het online" data-en="Take care of it online">Regel het online</p><h2 id="services-title" data-nl="Producten en diensten" data-en="Products and services">Producten en diensten</h2></div>
-                <a class="text-link page-link" href="pages/diensten.html" data-nl="Bekijk alle diensten" data-en="View all services">Bekijk alle diensten</a>
+        <div class="container home-content">
+            <section class="home-section quick-section" aria-labelledby="quick-title">
+                <div class="quick-intro">
+                    <p class="eyebrow" data-nl="Direct regelen" data-en="Get things done">Direct regelen</p>
+                    <h2 id="quick-title" data-nl="Snel naar" data-en="Quick links">Snel naar</h2>
+                    <p data-nl="Veelgebruikte diensten en informatie." data-en="Popular services and information.">
+                        Veelgebruikte diensten en informatie.</p>
+                    <a class="text-link page-link" href="pages/diensten.html" data-nl="Alle onderwerpen bekijken"
+                        data-en="View all topics">Alle onderwerpen bekijken</a>
+                </div>
+                <ul class="quick-links">
+                    <li><a class="quick-link page-link" href="pages/afspraak.html"><span data-nl="Afspraak maken"
+                                data-en="Make an appointment">Afspraak maken</span><span aria-hidden="true">→</span></a>
+                    </li>
+                    <li><a class="quick-link page-link" href="pages/melding.html"><span
+                                data-nl="Melding openbare ruimte" data-en="Public-space report">Melding openbare
+                                ruimte</span><span aria-hidden="true">→</span></a></li>
+                    <li><a class="quick-link page-link" href="pages/dienst-verhuizing.html"><span data-nl="Verhuizen"
+                                data-en="Moving home">Verhuizen</span><span aria-hidden="true">→</span></a></li>
+                    <li><a class="quick-link page-link" href="pages/diensten.html"><span data-nl="Parkeren"
+                                data-en="Parking">Parkeren</span><span aria-hidden="true">→</span></a></li>
+                    <li><a class="quick-link page-link" href="pages/dienst-paspoort.html"><span
+                                data-nl="Paspoort en identiteitskaart" data-en="Passport and identity card">Paspoort en
+                                identiteitskaart</span><span aria-hidden="true">→</span></a></li>
+                    <li><a class="quick-link page-link" href="pages/diensten.html"><span data-nl="Belastingen"
+                                data-en="Taxes">Belastingen</span><span aria-hidden="true">→</span></a></li>
+                </ul>
+            </section>
+
+            <section class="home-section" aria-labelledby="services-title">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow" data-nl="Regel het online" data-en="Take care of it online">Regel het online
+                        </p>
+                        <h2 id="services-title" data-nl="Producten en diensten" data-en="Products and services">
+                            Producten en diensten</h2>
+                    </div>
+                    <a class="text-link page-link" href="pages/diensten.html" data-nl="Bekijk alle diensten"
+                        data-en="View all services">Bekijk alle diensten</a>
+                </div>
+                <ul class="card-list service-cards">
+                    <li class="card service-card">
+                        <p class="card-kicker" data-nl="Paspoort en ID-kaart" data-en="Passport and ID card">Paspoort en
+                            ID-kaart</p>
+                        <h3><a class="page-link" href="pages/dienst-paspoort.html" data-nl="Paspoort aanvragen"
+                                data-en="Apply for a passport">Paspoort aanvragen</a></h3>
+                        <p data-nl="Lees wat u nodig heeft voor uw aanvraag."
+                            data-en="Find out what you need for your application.">Lees wat u nodig heeft voor uw
+                            aanvraag.</p>
+                    </li>
+                    <li class="card service-card">
+                        <p class="card-kicker" data-nl="Afval en grondstoffen" data-en="Waste and recycling">Afval en
+                            grondstoffen</p>
+                        <h3><a class="page-link" href="pages/diensten.html?q=afval" data-nl="Afval en grofvuil"
+                                data-en="Waste and bulky waste">Afval en grofvuil</a></h3>
+                        <p data-nl="Informatie over afval ophalen en afval melden."
+                            data-en="Information about waste collection and reporting waste.">Informatie over afval
+                            ophalen en afval melden.</p>
+                    </li>
+                    <li class="card service-card">
+                        <p class="card-kicker" data-nl="Parkeren" data-en="Parking">Parkeren</p>
+                        <h3><a class="page-link" href="pages/diensten.html?q=parkeren" data-nl="Parkeervergunning"
+                                data-en="Parking permit">Parkeervergunning</a></h3>
+                        <p data-nl="Bekijk informatie over vergunningen en parkeren."
+                            data-en="Information about permits and parking.">Bekijk informatie over vergunningen en
+                            parkeren.</p>
+                    </li>
+                </ul>
+            </section>
+        </div>
+
+        <section class="home-section section-tinted">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow" data-nl="Blijf op de hoogte" data-en="Stay up to date">Blijf op de hoogte</p>
+                        <h2 data-nl="Nieuws en bekendmakingen" data-en="News and public notices">Nieuws en
+                            bekendmakingen</h2>
+                    </div>
+                    <a class="text-link page-link" href="pages/nieuws.html" data-nl="Alle nieuwsberichten"
+                        data-en="All news">Alle nieuwsberichten</a>
+                </div>
+                <ul class="card-list news-cards">
+                    <li class="card news-card">
+                        <p class="card-kicker" data-nl="Voorbeeldbericht · Nieuws" data-en="Sample story · News">
+                            Voorbeeldbericht · Nieuws</p>
+                        <h3><a class="page-link" href="pages/nieuws-detail.html" data-nl="Nieuws uit Amsterdam"
+                                data-en="News from Amsterdam">Nieuws uit Amsterdam</a></h3>
+                        <p data-nl="Voorbeeldinhoud voor de frontend-demo."
+                            data-en="Sample content for this frontend demo.">Voorbeeldinhoud voor de frontend-demo.</p>
+                    </li>
+                    <li class="card news-card">
+                        <p class="card-kicker" data-nl="Voorbeeldbericht · Bekendmaking"
+                            data-en="Sample notice · Public notice">Voorbeeldbericht · Bekendmaking</p>
+                        <h3><a class="page-link" href="pages/nieuws-detail.html" data-nl="Bekendmakingen en besluiten"
+                                data-en="Public notices and decisions">Bekendmakingen en besluiten</a></h3>
+                        <p data-nl="Een overzicht van bekendmakingen van de gemeente."
+                            data-en="An overview of municipal public notices.">Een overzicht van bekendmakingen van de
+                            gemeente.</p>
+                    </li>
+                    <li class="card news-card">
+                        <p class="card-kicker" data-nl="Voorbeeldbericht · Update" data-en="Sample story · Update">
+                            Voorbeeldbericht · Update</p>
+                        <h3><a class="page-link" href="pages/nieuws-detail.html" data-nl="Updates voor de stad"
+                                data-en="Updates for the city">Updates voor de stad</a></h3>
+                        <p data-nl="Voorbeeldinhoud voor de frontend-demo."
+                            data-en="Sample content for this frontend demo.">Voorbeeldinhoud voor de frontend-demo.</p>
+                    </li>
+                </ul>
             </div>
-            <ul class="card-list service-cards">
-                <li class="card service-card"><p class="card-kicker" data-nl="Paspoort en ID-kaart" data-en="Passport and ID card">Paspoort en ID-kaart</p><h3><a class="page-link" href="pages/dienst-paspoort.html" data-nl="Paspoort aanvragen" data-en="Apply for a passport">Paspoort aanvragen</a></h3><p data-nl="Lees wat u nodig heeft voor uw aanvraag." data-en="Find out what you need for your application.">Lees wat u nodig heeft voor uw aanvraag.</p></li>
-                <li class="card service-card"><p class="card-kicker" data-nl="Afval en grondstoffen" data-en="Waste and recycling">Afval en grondstoffen</p><h3><a class="page-link" href="pages/diensten.html?q=afval" data-nl="Afval en grofvuil" data-en="Waste and bulky waste">Afval en grofvuil</a></h3><p data-nl="Informatie over afval ophalen en afval melden." data-en="Information about waste collection and reporting waste.">Informatie over afval ophalen en afval melden.</p></li>
-                <li class="card service-card"><p class="card-kicker" data-nl="Parkeren" data-en="Parking">Parkeren</p><h3><a class="page-link" href="pages/diensten.html?q=parkeren" data-nl="Parkeervergunning" data-en="Parking permit">Parkeervergunning</a></h3><p data-nl="Bekijk informatie over vergunningen en parkeren." data-en="Information about permits and parking.">Bekijk informatie over vergunningen en parkeren.</p></li>
-            </ul>
         </section>
-    </div>
 
-    <section class="home-section section-tinted">
-        <div class="container">
-            <div class="section-heading">
-                <div><p class="eyebrow" data-nl="Blijf op de hoogte" data-en="Stay up to date">Blijf op de hoogte</p><h2 data-nl="Nieuws en bekendmakingen" data-en="News and public notices">Nieuws en bekendmakingen</h2></div>
-                <a class="text-link page-link" href="pages/nieuws.html" data-nl="Alle nieuwsberichten" data-en="All news">Alle nieuwsberichten</a>
+        <section class="home-section projects-section">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow" data-nl="Samen werken aan de stad" data-en="Building the city together">Samen
+                            werken aan de stad</p>
+                        <h2 data-nl="Projecten in Amsterdam" data-en="Projects in Amsterdam">Projecten in Amsterdam</h2>
+                    </div>
+                    <a class="text-link page-link" href="pages/projecten.html" data-nl="Bekijk alle projecten"
+                        data-en="View all projects">Bekijk alle projecten</a>
+                </div>
+                <ul class="card-list project-cards">
+                    <li class="card project-card">
+                        <p class="card-kicker" data-nl="Voorbeeldproject · In uitvoering"
+                            data-en="Sample project · In progress">Voorbeeldproject · In uitvoering</p>
+                        <h3><a class="page-link" href="pages/project-detail.html" data-nl="Een leefbare stad"
+                                data-en="A liveable city">Een leefbare stad</a></h3>
+                        <p data-nl="Voorbeeldinformatie over een gemeentelijk project."
+                            data-en="Sample information about a municipal project.">Voorbeeldinformatie over een
+                            gemeentelijk project.</p>
+                    </li>
+                    <li class="card project-card">
+                        <p class="card-kicker" data-nl="Voorbeeldproject · Amsterdam"
+                            data-en="Sample project · Amsterdam">Voorbeeldproject · Amsterdam</p>
+                        <h3><a class="page-link" href="pages/project-detail.html" data-nl="Werkzaamheden in de buurt"
+                                data-en="Works in your neighbourhood">Werkzaamheden in de buurt</a></h3>
+                        <p data-nl="Bekijk hoe projecten en werkzaamheden worden toegelicht."
+                            data-en="See how projects and local works are presented.">Bekijk hoe projecten en
+                            werkzaamheden worden toegelicht.</p>
+                    </li>
+                    <li class="card project-card">
+                        <p class="card-kicker" data-nl="Voorbeeldproject · Denk mee"
+                            data-en="Sample project · Have your say">Voorbeeldproject · Denk mee</p>
+                        <h3><a class="page-link" href="pages/project-detail.html" data-nl="Denk mee over Amsterdam"
+                                data-en="Have your say about Amsterdam">Denk mee over Amsterdam</a></h3>
+                        <p data-nl="Voorbeeldinformatie over participatie in de stad."
+                            data-en="Sample information about participation in the city.">Voorbeeldinformatie over
+                            participatie in de stad.</p>
+                    </li>
+                </ul>
             </div>
-            <ul class="card-list news-cards">
-                <li class="card news-card"><p class="card-kicker" data-nl="Voorbeeldbericht · Nieuws" data-en="Sample story · News">Voorbeeldbericht · Nieuws</p><h3><a class="page-link" href="pages/nieuws-detail.html" data-nl="Nieuws uit Amsterdam" data-en="News from Amsterdam">Nieuws uit Amsterdam</a></h3><p data-nl="Voorbeeldinhoud voor de frontend-demo." data-en="Sample content for this frontend demo.">Voorbeeldinhoud voor de frontend-demo.</p></li>
-                <li class="card news-card"><p class="card-kicker" data-nl="Voorbeeldbericht · Bekendmaking" data-en="Sample notice · Public notice">Voorbeeldbericht · Bekendmaking</p><h3><a class="page-link" href="pages/nieuws-detail.html" data-nl="Bekendmakingen en besluiten" data-en="Public notices and decisions">Bekendmakingen en besluiten</a></h3><p data-nl="Een overzicht van bekendmakingen van de gemeente." data-en="An overview of municipal public notices.">Een overzicht van bekendmakingen van de gemeente.</p></li>
-                <li class="card news-card"><p class="card-kicker" data-nl="Voorbeeldbericht · Update" data-en="Sample story · Update">Voorbeeldbericht · Update</p><h3><a class="page-link" href="pages/nieuws-detail.html" data-nl="Updates voor de stad" data-en="Updates for the city">Updates voor de stad</a></h3><p data-nl="Voorbeeldinhoud voor de frontend-demo." data-en="Sample content for this frontend demo.">Voorbeeldinhoud voor de frontend-demo.</p></li>
-            </ul>
-        </div>
-    </section>
-
-    <section class="home-section projects-section">
-        <div class="container">
-            <div class="section-heading">
-                <div><p class="eyebrow" data-nl="Samen werken aan de stad" data-en="Building the city together">Samen werken aan de stad</p><h2 data-nl="Projecten in Amsterdam" data-en="Projects in Amsterdam">Projecten in Amsterdam</h2></div>
-                <a class="text-link page-link" href="pages/projecten.html" data-nl="Bekijk alle projecten" data-en="View all projects">Bekijk alle projecten</a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="footer-brand page-link" href="index.html">Gemeente Amsterdam</a>
+            <div>
+                <h2 data-nl="Contact" data-en="Contact">Contact</h2>
+                <p data-nl="Vragen? Bel de gemeente Amsterdam." data-en="Questions? Call the City of Amsterdam.">Vragen?
+                    Bel de gemeente Amsterdam.</p><a href="tel:14020">14 020</a>
             </div>
-            <ul class="card-list project-cards">
-                <li class="card project-card"><p class="card-kicker" data-nl="Voorbeeldproject · In uitvoering" data-en="Sample project · In progress">Voorbeeldproject · In uitvoering</p><h3><a class="page-link" href="pages/project-detail.html" data-nl="Een leefbare stad" data-en="A liveable city">Een leefbare stad</a></h3><p data-nl="Voorbeeldinformatie over een gemeentelijk project." data-en="Sample information about a municipal project.">Voorbeeldinformatie over een gemeentelijk project.</p></li>
-                <li class="card project-card"><p class="card-kicker" data-nl="Voorbeeldproject · Amsterdam" data-en="Sample project · Amsterdam">Voorbeeldproject · Amsterdam</p><h3><a class="page-link" href="pages/project-detail.html" data-nl="Werkzaamheden in de buurt" data-en="Works in your neighbourhood">Werkzaamheden in de buurt</a></h3><p data-nl="Bekijk hoe projecten en werkzaamheden worden toegelicht." data-en="See how projects and local works are presented.">Bekijk hoe projecten en werkzaamheden worden toegelicht.</p></li>
-                <li class="card project-card"><p class="card-kicker" data-nl="Voorbeeldproject · Denk mee" data-en="Sample project · Have your say">Voorbeeldproject · Denk mee</p><h3><a class="page-link" href="pages/project-detail.html" data-nl="Denk mee over Amsterdam" data-en="Have your say about Amsterdam">Denk mee over Amsterdam</a></h3><p data-nl="Voorbeeldinformatie over participatie in de stad." data-en="Sample information about participation in the city.">Voorbeeldinformatie over participatie in de stad.</p></li>
-            </ul>
+            <div>
+                <h2 data-nl="Online regelen" data-en="Online services">Online regelen</h2>
+                <p><a class="page-link" href="pages/diensten.html" data-nl="Producten en diensten"
+                        data-en="Products and services">Producten en diensten</a></p>
+                <p><a class="page-link" href="pages/contact.html" data-nl="Contact en openingstijden"
+                        data-en="Contact and opening hours">Contact en openingstijden</a></p>
+            </div>
+            <p class="footer-note">© Gemeente Amsterdam</p>
         </div>
-    </section>
-</main>
-<footer class="site-footer">
-    <div class="container footer-content">
-        <a class="footer-brand page-link" href="index.html">Gemeente Amsterdam</a>
-        <div><h2 data-nl="Contact" data-en="Contact">Contact</h2><p data-nl="Vragen? Bel de gemeente Amsterdam." data-en="Questions? Call the City of Amsterdam.">Vragen? Bel de gemeente Amsterdam.</p><a href="tel:14020">14 020</a></div>
-        <div><h2 data-nl="Online regelen" data-en="Online services">Online regelen</h2><p><a class="page-link" href="pages/diensten.html" data-nl="Producten en diensten" data-en="Products and services">Producten en diensten</a></p><p><a class="page-link" href="pages/contact.html" data-nl="Contact en openingstijden" data-en="Contact and opening hours">Contact en openingstijden</a></p></div>
-        <p class="footer-note">© Gemeente Amsterdam</p>
-    </div>
-</footer>
+    </footer>
 </body>
+
 </html>
