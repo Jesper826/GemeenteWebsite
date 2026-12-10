@@ -8,6 +8,10 @@ function setLanguage(selectedLanguage) {
         element.textContent = element.dataset[selectedLanguage];
     });
 
+    document.querySelectorAll("[data-placeholder-nl][data-placeholder-en]").forEach((element) => {
+        element.placeholder = element.dataset[`placeholder${selectedLanguage === "nl" ? "Nl" : "En"}`];
+    });
+
     if (languageButton) {
         languageButton.textContent = selectedLanguage === "nl" ? "EN" : "NL";
         languageButton.setAttribute(
@@ -17,12 +21,14 @@ function setLanguage(selectedLanguage) {
     }
 
     document.querySelectorAll(".page-link").forEach((link) => {
-        const target = new URL(link.getAttribute("href"), window.location.href);
+        const href = link.getAttribute("href");
+        const target = new URL(href, window.location.href);
         target.searchParams.set("lang", selectedLanguage);
-        link.href = `${target.pathname.split("/").pop()}?${target.searchParams.toString()}`;
+        const path = href.split(/[?#]/)[0];
+        link.setAttribute("href", `${path}?${target.searchParams.toString()}${target.hash}`);
     });
 
-    document.querySelectorAll('.search-form input[name="lang"]').forEach((input) => {
+    document.querySelectorAll('.search-form input[name="lang"], .hero-search input[name="lang"]').forEach((input) => {
         input.value = selectedLanguage;
     });
 
@@ -42,9 +48,12 @@ if (languageButton) {
 }
 
 document.querySelectorAll(".static-form").forEach((form) => {
-    form.querySelector('button[type="button"]').addEventListener("click", () => {
-        if (form.reportValidity()) {
-            form.querySelector(".form-notice").hidden = false;
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const notice = form.querySelector(".form-notice");
+        if (notice) {
+            notice.hidden = false;
+            notice.focus();
         }
     });
 });
@@ -59,13 +68,14 @@ if (appointmentDate) {
     ].join("-");
 }
 
+const queryParameters = new URLSearchParams(window.location.search);
 const searchInput = document.querySelector("#site-search");
 const searchFeedback = document.querySelector("#search-feedback");
 const searchResults = document.querySelector("#search-results");
 setLanguage(language);
 
 if (searchInput && searchFeedback && searchResults) {
-    const query = new URLSearchParams(window.location.search).get("q") || "";
+    const query = queryParameters.get("q") || "";
     searchInput.value = query;
 
     const normalizedQuery = query.trim().toLocaleLowerCase(language);
@@ -79,9 +89,41 @@ if (searchInput && searchFeedback && searchResults) {
 
     if (normalizedQuery !== "") {
         searchFeedback.textContent = language === "nl"
-            ? `${visibleResults} resultaat${visibleResults === 1 ? "" : "en"} gevonden.`
+            ? `${visibleResults} ${visibleResults === 1 ? "resultaat" : "resultaten"} gevonden.`
             : `${visibleResults} result${visibleResults === 1 ? "" : "s"} found.`;
+        if (visibleResults === 0) {
+            const emptyMessage = document.querySelector("#search-empty");
+            if (emptyMessage) emptyMessage.hidden = false;
+        }
     } else {
         searchFeedback.textContent = language === "nl" ? "Vul een zoekterm in." : "Enter a search term.";
     }
+}
+
+const serviceList = document.querySelector("#service-results");
+const serviceFeedback = document.querySelector("#service-feedback");
+if (serviceList && serviceFeedback) {
+    const themeFilter = document.querySelector("#service-theme");
+    const audienceFilter = document.querySelector("#service-audience");
+    const queryFilter = (queryParameters.get("q") || "").trim().toLocaleLowerCase(language);
+    const serviceCards = [...serviceList.querySelectorAll("[data-service]")];
+
+    function filterServices() {
+        let visibleServices = 0;
+        serviceCards.forEach((card) => {
+            const matchesTheme = !themeFilter || themeFilter.value === "all" || card.dataset.theme === themeFilter.value;
+            const matchesAudience = !audienceFilter || audienceFilter.value === "all" || card.dataset.audience === audienceFilter.value;
+            const matchesQuery = queryFilter === "" || card.textContent.toLocaleLowerCase(language).includes(queryFilter);
+            card.hidden = !(matchesTheme && matchesAudience && matchesQuery);
+            if (!card.hidden) visibleServices += 1;
+        });
+
+        serviceFeedback.textContent = language === "nl"
+            ? `${visibleServices} dienst${visibleServices === 1 ? "" : "en"} gevonden.`
+            : `${visibleServices} service${visibleServices === 1 ? "" : "s"} found.`;
+    }
+
+    themeFilter?.addEventListener("change", filterServices);
+    audienceFilter?.addEventListener("change", filterServices);
+    filterServices();
 }
